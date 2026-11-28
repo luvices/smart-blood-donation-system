@@ -1,0 +1,16 @@
+T01  PASS  Registrasi pendonor valid
+T02  PASS  Registrasi dengan nama kosong ditolak
+T03  PASS  Donasi tercatat dan masa simpan sesuai komponen
+T04  PASS  Donor ulang sebelum 60 hari ditolak
+T05  PASS  Donor di bawah berat 45 kg atau di luar usia 17-60 ditolak
+T06  PASS  Kecocokan sel darah merah mengikuti ABO dan rhesus
+T07  PASS  Kecocokan plasma kebalikan dari sel darah merah
+T08  PASS  Permintaan rutin tanpa golongan sama jadi backorder
+T09  PASS  Permintaan darurat dipenuhi sebagian, golongan sama didahulukan
+T10  PASS  Antrean memprioritaskan darurat di atas rutin
+T11  PASS  Kantong yang paling cepat kedaluwarsa dikirim lebih dulu (FEFO)
+T12  PASS  Kantong kedaluwarsa tidak dikirim, dibuang, dan ditolak saat dikeluarkan
+T13  PASS  Data tersimpan ke berkas dan dapat dimuat kembali
+T14  PASS  Jumlah permintaan atau ID rumah sakit tidak valid ditolak
+
+Hasil: 14 lulus, 0 gagal, total 14
