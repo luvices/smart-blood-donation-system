@@ -9,7 +9,7 @@ Tema D17. Kelas E.
 | Fahmi Miftahudin | 257006111146 |
 | Dafa Zahran | 257006111188 |
 
-Aplikasi konsol (Java) untuk mengelola pendonor, stok kantong darah, permintaan rumah sakit, dan distribusi darah.
+Aplikasi Java (konsol dan grafis) untuk mengelola pendonor, stok kantong darah, permintaan rumah sakit, dan distribusi darah. Antarmuka grafis memakai Swing bawaan JDK.
 
 ## Kebutuhan
 
@@ -21,14 +21,16 @@ Linux atau macOS:
 
 ```
 ./build.sh
-java -cp out bloodbank.ui.ConsoleApp
+java -cp out bloodbank.ui.ConsoleApp   # versi konsol
+java -cp out bloodbank.ui.GuiApp       # versi grafis
 ```
 
 Windows:
 
 ```
 build.bat
-java -cp out bloodbank.ui.ConsoleApp
+java -cp out bloodbank.ui.ConsoleApp   # versi konsol
+java -cp out bloodbank.ui.GuiApp       # versi grafis
 ```
 
 Data disimpan di folder `data/` (dibuat otomatis). Untuk mencoba cepat, pilih menu 14 (Muat data contoh).
@@ -52,7 +54,7 @@ src/bloodbank/
   service/     BloodBank
   storage/     DataStore
   exceptions/  BloodBankException dan empat turunannya
-  ui/          ConsoleApp, SampleData
+  ui/          ConsoleApp (konsol), GuiApp (Swing), SampleData
   test/        TestRunner
 docs/diagram/  Diagram UML (use case, class, sequence, activity, penyimpanan)
 ```
